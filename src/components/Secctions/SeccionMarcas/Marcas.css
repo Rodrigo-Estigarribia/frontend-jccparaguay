@@ -1,0 +1,34 @@
+.sectionMar {
+  padding: 2rem;
+  overflow: hidden;
+}
+
+.sectionMar h2 {
+  margin-bottom: 1rem;
+}
+
+.carouselMar {
+  width: 100%;
+  overflow: hidden;
+}
+
+.trackMar {
+  display: flex;
+  width: max-content;
+  animation: scroll 40s linear infinite;
+}
+
+.trackMar img {
+  width: 150px;
+  margin-right: 2rem;
+  object-fit: contain;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}

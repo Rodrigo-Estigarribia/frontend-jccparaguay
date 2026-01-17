@@ -1,0 +1,28 @@
+.footer {
+  background-color:  #121212;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.socials img {
+  width: 32px;
+  height: 32px;
+  transition: transform 0.2s;
+}
+
+.socials img:hover {
+  transform: scale(1.2);
+}
+
+.copy {
+  font-size: 0.875rem;
+  color: #d1d5db;
+}

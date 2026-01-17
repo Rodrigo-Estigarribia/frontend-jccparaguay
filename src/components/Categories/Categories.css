@@ -1,0 +1,19 @@
+.categoriesBar {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  background-color: #292525;
+}
+
+.categoriesBar button {
+  background: none;
+  border: none;
+  color: #B3B3B3;
+  padding: 0.5rem 1rem;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.categoriesBar button:hover {
+  background: #FF6D00;
+}
